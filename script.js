@@ -2,11 +2,11 @@ const root = document.documentElement;
 const links = document.querySelector('.links');
 const menuBtn = document.querySelector('.menu-btn');
 
-// Theme: saved choice first, otherwise dark
+// Theme: saved choice first, otherwise light
 function readTheme() {
   try { return localStorage.getItem('theme'); } catch { return null; }
 }
-root.dataset.theme = readTheme() || 'dark';
+root.dataset.theme = readTheme() || 'light';
 
 document.querySelector('.theme-btn').addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
