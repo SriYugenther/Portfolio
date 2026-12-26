@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Yugenther B | Embedded Systems Engineer</title>
+  <meta name="description" content="Sri Yugenther B, embedded systems engineer: AUTOSAR communication, C/C++ firmware, FreeRTOS, Zephyr, IoT and PCB design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Caveat:wght@500..700&family=Figtree:wght@400..700&family=Geist+Mono:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress"></div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="dots" aria-hidden="true"></div>
+  <svg class="cursor-gauge" viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="g-track" cx="24" cy="24" r="20" pathLength="360"/>
+    <circle class="g-value" cx="24" cy="24" r="20" pathLength="360"/>
+    <line class="g-needle" x1="24" y1="15" x2="24" y2="8"/>
+  </svg>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="logo" href="#top">Sri Yugenther<em>.</em></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" aria-label="Switch light or dark theme">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="status"><i></i><span><span id="greeting">Hello</span>, nice to meet you</span></p>
+        <p class="hand hello">Hey, Sri Yugenther here!</p>
+        <h1>I'm an<br><span class="marked">embedded engineer.<svg viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C70 5 150 4 214 8S340 15 396 6M58 17C140 12 250 12 330 16"/></svg></span></h1>
+        <p class="lead">With PCB design knowledge, currently working in the automotive field.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">See my work</a>
+          <a class="btn" href="Sri_Yugenther_B_Resume.pdf" download="Sri_Yugenther_B_Resume.pdf">Get my resume</a>
+        </div>
+      </div>
+
+      <!-- 3D board: drag to rotate -->
+      <div class="stage" aria-hidden="true">
+        <div class="board3d">
+          <div class="layer l3"></div><div class="layer l2"></div><div class="layer l1"></div>
+          <svg class="face" viewBox="0 0 400 400">
+            <rect class="pcb" x="1" y="1" width="398" height="398" rx="18"/>
+            <path class="copper" d="M44 190H66M44 210H66M122 190H152M122 210H152M200 142V100L220 80H275M216 142V114L234 96H275M232 142V128L248 112H275M258 166H292M258 180H292M258 214H284L304 244H318M258 230H274L300 266H318M72 356V328M112 302H158L182 278V258M206 258V306L246 342V352M222 258V298L268 342V352M238 258V290L290 342V352"/>
+            <path class="signal" d="M44 190H66M44 210H66M122 190H152M122 210H152M200 142V100L220 80H275M216 142V114L234 96H275M232 142V128L248 112H275M258 166H292M258 180H292M258 214H284L304 244H318M258 230H274L300 266H318M72 356V328M112 302H158L182 278V258M206 258V306L246 342V352M222 258V298L268 342V352M238 258V290L290 342V352"/>
+            <!-- chip pins -->
+            <path class="pins" d="M162 146H250M162 254H250M154 162V250M258 162V250"/>
+            <path class="pins" d="M72 168H118M72 232H118M316 234H356M316 282H356"/>
+            <!-- antenna -->
+            <path class="antenna" d="M284 40V14H296V32H308V14H320V32H332V14H344V32H356V14H372"/>
+            <g class="pad">
+              <circle cx="134" cy="190" r="4"/><circle cx="134" cy="210" r="4"/><circle cx="200" cy="112" r="4"/><circle cx="284" cy="214" r="4"/><circle cx="274" cy="230" r="4"/><circle cx="158" cy="302" r="4"/><circle cx="222" cy="286" r="4"/>
+              <circle class="hole" cx="24" cy="24" r="9"/><circle class="hole" cx="24" cy="376" r="9"/><circle class="hole" cx="376" cy="376" r="9"/>
+            </g>
+            <g class="silk">
+              <text x="294" y="200">16 MHz</text><text x="318" y="300">SENSOR</text>
+              <text x="246" y="392">SWD</text><text x="124" y="380">12V IN</text>
+              <text x="46" y="42" class="big">CAN–IoT NODE</text>
+            </g>
+          </svg>
+          <div class="part mcu"><b>STM32</b></div>
+          <div class="part trcv"><b>CAN<br>TRCV</b></div>
+          <div class="part conn"><b>CAN</b></div>
+          <div class="part iot"><b>ESP32<small>Wi-Fi · BLE</small></b></div>
+          <div class="part xtal"><b></b></div>
+          <div class="part sensor"><b>I²C</b></div>
+          <div class="part ldo"><b>PWR</b></div>
+          <div class="part power"><b></b></div>
+          <div class="part swd"><b></b></div>
+          <div class="part cap c1"></div><div class="part cap c2"></div><div class="part cap c3"></div>
+          <div class="led"></div>
+        </div>
+        <p class="hint">drag to rotate ↻</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div><span>AUTOSAR COM</span><span>Embedded C / C++</span><span>CAN &amp; CAN-FD</span><span>FreeRTOS</span><span>Zephyr RTOS</span><span>STM32</span><span>ESP32</span><span>MQTT</span><span>KiCad</span><span>AUTOSAR COM</span><span>Embedded C / C++</span><span>CAN &amp; CAN-FD</span><span>FreeRTOS</span><span>Zephyr RTOS</span><span>STM32</span><span>ESP32</span><span>MQTT</span><span>KiCad</span></div></div>
+
+    <section id="about" class="section">
+      <h2>The person behind the dashboard</h2>
+      <div class="intro">
+        <figure class="photo">
+          <span>SY</span>
+          <img src="photo.jpg" width="640" height="640" alt="Sri Yugenther in a black blazer and sunglasses" onerror="this.remove()">
+          <figcaption>hey, that's me</figcaption>
+        </figure>
+        <div>
+          <p class="lead">I'm a software developer at Visteon in Coimbatore. I work on the AUTOSAR communication stack for cockpit domain ECUs, the computers behind a car's instrument cluster and infotainment screens. Before that I wrote STM32 and ESP32 firmware for connected devices.</p>
+          <p class="note">From river-water sensors to car cockpits, all on small chips.</p>
+        </div>
+      </div>
+      <div class="grid three">
+        <article class="card"><h3>Automotive software</h3><p>AUTOSAR COM stack work, from requirements and design through to testing.</p></article>
+        <article class="card"><h3>Firmware &amp; IoT</h3><p>Real-time C/C++ on STM32 and ESP32, with data sent on over Wi-Fi and MQTT.</p></article>
+        <article class="card"><h3>PCB design</h3><p>Schematics, component selection and multi-layer boards in KiCad.</p></article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>My toolkit</h2>
+      <div class="grid three">
+        <div class="card"><h3>Languages</h3><ul class="tags"><li>C</li><li>C++</li><li>Python</li><li>Verilog</li><li>Assembly</li></ul></div>
+        <div class="card"><h3>Chips &amp; RTOS</h3><ul class="tags"><li>STM32F4</li><li>ESP32</li><li>ARM7TDMI</li><li>Raspberry Pi</li><li>Arduino</li><li>FreeRTOS</li><li>Zephyr</li></ul></div>
+        <div class="card"><h3>Automotive</h3><ul class="tags"><li>AUTOSAR COM</li><li>CAN</li><li>CAN-FD</li><li>Rhapsody</li><li>Robot Framework</li></ul></div>
+        <div class="card"><h3>IoT &amp; Cloud</h3><ul class="tags"><li>MQTT</li><li>BLE</li><li>Wi-Fi</li><li>LoRa</li><li>AWS EC2</li><li>S3</li><li>RDS</li><li>IAM</li></ul></div>
+        <div class="card"><h3>PCB design</h3><ul class="tags"><li>KiCad</li><li>Schematic capture</li><li>Multi-layer PCB</li><li>Power distribution</li><li>I²C</li><li>SPI</li><li>UART</li></ul></div>
+        <div class="card"><h3>Debug &amp; Tools</h3><ul class="tags"><li>Trace32</li><li>Keil MDK</li><li>STM32CubeIDE</li><li>Code Composer Studio</li><li>TinyML basics</li></ul></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Things I've built</h2>
+      <div class="grid two">
+        <article class="card project"><p class="eyebrow">Automotive · Silver Award at Visteon</p><h3>AUTOSAR COM Analyzer</h3><p>A monitoring tool with embedded and GUI-based views. It shows how messages move through the AUTOSAR COM stack, so the communication flow can be checked and validated.</p><ul class="tags"><li>AUTOSAR</li><li>Embedded</li><li>GUI</li></ul></article>
+        <article class="card project"><p class="eyebrow">Firmware · Cloud</p><h3>Over-the-air updates for ESP32</h3><p>A framework that updates devices remotely over Wi-Fi and HTTPS. It verifies each firmware image and rolls back if an update fails. A Flutter app and AWS handle deployment and monitoring.</p><ul class="tags"><li>ESP-IDF</li><li>HTTPS</li><li>AWS</li><li>Flutter</li></ul></article>
+        <article class="card project"><p class="eyebrow">IoT · Patent filed</p><h3>Detecting carbendazim in river water</h3><p>IoT nodes that detect the fungicide carbendazim using cyclic voltammetry. I designed the custom PCB with op-amp signal conditioning and built the link to a mobile app.</p><ul class="tags"><li>PCB design</li><li>Arduino</li><li>Raspberry Pi</li><li>AWS EC2</li></ul></article>
+        <article class="card project"><p class="eyebrow">Security · Published by Springer</p><h3>Lightweight encryption for edge devices</h3><p>An enhanced LEA cipher on a Cyclone IV FPGA, checked with NIST SP 800 statistical tests and used to encrypt DICOM medical images in real time. Published in Springer CCIS (ATIS 2024).</p><ul class="tags"><li>FPGA</li><li>Cryptography</li><li>Cyclone IV</li></ul></article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>The journey so far</h2>
+      <ol class="timeline">
+        <li><p class="eyebrow">Jan 2025 – Present · Coimbatore</p><h3>Software Developer · Visteon</h3>
+          <ul>
+            <li>Develop the AUTOSAR COM stack for cockpit domain ECUs, covering requirement analysis, high-level design in Rhapsody, configuration and detailed design for AUTOSAR R25-11.</li>
+            <li>Built the AUTOSAR COM Analyzer to monitor and validate communication flow.</li>
+            <li>Built Python and Robot Framework tools that automate functional testing of COM stack components.</li>
+            <li>Test and debug on development boards with the hardware validation teams.</li>
+          </ul></li>
+        <li><p class="eyebrow">Jul 2023 – Dec 2024 · Chennai</p><h3>R&amp;D Intern · bEarly TechnoVations</h3>
+          <ul>
+            <li>Wrote STM32 and ESP32 firmware for a gait analysis system running at 100 samples per second on FreeRTOS, with local storage and MQTT to the cloud.</li>
+            <li>Connected the microcontrollers and sensors over SPI, I²C, ADC and UART.</li>
+            <li>Cut hardware component costs by 25% by making better use of on-chip peripherals.</li>
+            <li>Built an IoT prototype linking Raspberry Pi and ESP32 to the cloud.</li>
+          </ul></li>
+        <li><p class="eyebrow">Aug 2021 – Jul 2025 · Thanjavur</p><h3>B.Tech, Electronics &amp; Communication · SASTRA Deemed University</h3><p>CGPA 8.4457</p></li>
+        <li><p class="eyebrow">2019 and 2021 · Tiruchirappalli</p><h3>RS Krishnan Higher Secondary School</h3><p>90.06% in Class 12 (2021) and 90.08% in Class 10 (2019)</p></li>
+      </ol>
+    </section>
+
+    <section id="beyond" class="section">
+      <h2>Beyond the day job</h2>
+      <div class="bento">
+        <figure class="card snap">
+          <img src="photo-casual.jpg" width="900" height="1080" loading="lazy" alt="Sri Yugenther in a rain jacket, leaning on a vehicle in front of green hills">
+          <figcaption>off the clock</figcaption>
+        </figure>
+        <article class="card wide"><p class="eyebrow">🏆 Best Team Award</p><h3>C Hackathon at Visteon</h3><p>Conducted by Yeshwant Kanetkar.</p></article>
+        <article class="card wide"><p class="eyebrow">⚡ The Electronics Club, SASTRA</p><h3>Head of Embedded Systems and IoT</h3><p>Core team member. Organised workshops on PCB design, IoT and app development.</p></article>
+        <article class="card wide"><p class="eyebrow">🛠️ My hobby</p><h3>Designing hardware</h3><p>From schematic to finished board in KiCad.</p></article>
+        <article class="card wide"><p class="eyebrow">🤖 Robotics</p><h3>e-Yantra</h3><p>Took part in the robotics competition organised by IIT Bombay.</p></article>
+        <article class="card full"><p class="eyebrow">📜 NPTEL certifications, IIT Kharagpur</p><ul class="tags"><li>Industrial IoT 4.0</li><li>Cloud Computing</li><li>Ethical Hacking</li><li>Embedded Sensing, Actuation and Interfacing Systems</li></ul></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Let's build something</h2>
+      <p class="lead">Working on something embedded, automotive or connected? Write to me.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:sriyugentherb@gmail.com">Say hello</a>
+        <button class="btn copy" data-email="sriyugentherb@gmail.com">Copy email</button>
+        <a class="btn" href="https://www.linkedin.com/in/sri-yugenther-333232245/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Sri Yugenther B</footer>
+  <script src="script.js"></script>
+</body>
+</html>

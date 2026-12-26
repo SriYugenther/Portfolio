@@ -1,0 +1,9 @@
+# Only the files the website needs are published
+/*
+!/.gitignore
+!/index.html
+!/styles.css
+!/script.js
+!/photo.jpg
+!/photo-casual.jpg
+!/Sri_Yugenther_B_Resume.pdf
